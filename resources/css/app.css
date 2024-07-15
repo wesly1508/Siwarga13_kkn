@@ -1,0 +1,298 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+:root {
+    font-family: "Inter", sans-serif;
+    letter-spacing: -0.3px;
+    font-display: swap;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+/* Mengatur scrollbar untuk semua elemen */
+::-webkit-scrollbar {
+    width: 0;
+}
+
+/* Mengatur track atau jalur scrollbar */
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Mengatur handle atau pegangan scrollbar */
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 20px;
+}
+
+/* Mengatur handle scrollbar saat dihover */
+::-webkit-scrollbar-thumb:hover {
+    height: 5px;
+    background: #555;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.activeSidebar {
+    @apply flex items-center p-3 gap-2 rounded-xl bg-Neutral/10;
+}
+
+.activeFontSidebar {
+    @apply font-medium xl:text-sm lg:text-xs text-Primary/10;
+}
+
+.defaultSidebar {
+    @apply flex items-center p-3 gap-2 rounded-xl;
+}
+
+.defaultFontSidebar {
+    @apply font-medium xl:text-sm lg:text-xs text-Neutral/70;
+}
+
+.filterButton {
+    @apply xl:px-[1vw] xl:text-sm lg:px-[0.9vw] lg:text-[0.6rem] lg:py-[0.625rem] rounded-[1.25rem] border border-Neutral/30 font-normal text-Neutral/70 cursor-pointer bg-white hover:border-Primary/10 hover:text-Primary/10 hover:bg-white;
+}
+
+.activeFilterButton {
+    @apply border-Primary/10 text-Primary/10;
+}
+
+.focusElement {
+    @apply border-Primary/10 text-Primary/10;
+}
+
+.radio:checked {
+    box-shadow: 0 0 0 2px var(--fallback-b1, oklch(var(--b1) / 1)) inset,
+        0 0 0 3px var(--fallback-b1, oklch(var(--b1) / 1)) inset;
+}
+
+.groupInput {
+    @apply flex justify-between items-center gap-3;
+}
+
+.checkbox:checked {
+    background-image: linear-gradient(-45deg, transparent 65%, var(--chkbg) 50%),
+        linear-gradient(45deg, transparent 75%, var(--chkbg) 70%),
+        linear-gradient(-45deg, var(--chkbg) 45%, transparent 10%),
+        linear-gradient(
+            45deg,
+            var(--chkbg) 30%,
+            var(--chkfg) 38%,
+            var(--chkfg) 40%,
+            transparent 20%
+        ),
+        linear-gradient(-45deg, var(--chkfg) 50%, var(--chkbg) 50.99%);
+    --chkbg: #025864;
+}
+
+.activeSubmitButton {
+    @apply cursor-pointer bg-Primary/10 text-white;
+}
+
+.firstBodyTable {
+    @apply px-8 border-b 2xl:py-6 lg:py-5 bg-white overflow-ellipsis whitespace-nowrap max-lg:text-xs;
+}
+
+.bodyTable {
+    @apply xl:px-4 px-2 2xl:py-6 xl:py-2 py-2 max-lg:py-6 border-b bg-white 2xl:text-sm text-xs overflow-ellipsis whitespace-nowrap;
+}
+
+.buttonAnimation {
+    @apply transition ease-in-out duration-200 active:scale-95;
+}
+
+.fade-in {
+    animation: fadeIn ease 1s;
+    -webkit-animation: fadeIn ease 1s;
+    -moz-animation: fadeIn ease 1s;
+    -o-animation: fadeIn ease 1s;
+    -ms-animation: fadeIn ease 1s;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@-moz-keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@-webkit-keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@-o-keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@-ms-keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.TMCommandBar {
+    box-shadow: 0px 9px 27px 0px rgba(0, 0, 0, 0.07),
+        0px 3.76px 11.28px 0px rgba(0, 0, 0, 0.05),
+        0px 2.01px 6.031px 0px rgba(0, 0, 0, 0.04),
+        0px 1.127px 3.381px 0px rgba(0, 0, 0, 0.04),
+        0px 0.599px 1.796px 0px rgba(0, 0, 0, 0.03),
+        0px 0.249px 0.747px 0px rgba(0, 0, 0, 0.02);
+    padding: 4px;
+    border-radius: 0.5rem;
+    background-color: white;
+    @apply max-lg:p-1 max-[500px]:w-[40%] max-sm:w-[80%];
+}
+
+#toolbar {
+    @apply max-lg:flex max-lg:justify-center;
+}
+
+.TMCommandButton {
+    @apply max-lg:px-2 max-lg:py-1 max-lg:w-fit;
+}
+
+.TMInlineFormatted {
+    font-size: 0.875rem;
+}
+
+.modal {
+    z-index: 50;
+}
+
+.landingNav {
+    @apply text-Neutral/80 text-sm font-medium;
+}
+
+.activeLandingNav {
+    @apply text-Neutral/100 font-semibold text-sm;
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -0.75rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 5px;
+    height: 5px;
+    background-color: black;
+    border-radius: 50%;
+    display: block;
+}
+
+.activeChart {
+    @apply bg-[#02586414] text-Primary/10;
+}
+
+@keyframes slideInFromLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slidInFromUp {
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideFromBottom {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(-100%);
+        opacity: 1;
+    }
+}
+
+.slideLeft {
+    animation: 1.3s ease-out 0s 1 slideInFromLeft;
+}
+
+.slideRight {
+    animation: 1.3s ease-out 0s 1 slideInFromRight;
+}
+
+.slideUp {
+    animation: 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) 0s 1 slidInFromUp;
+}
+
+.slideDown {
+    animation: 0.6s ease-in-out 0s 1 slideFromBottom;
+}
+
+.carousel-item {
+    display: none;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.carousel-item.active {
+    display: block;
+    opacity: 1;
+}
